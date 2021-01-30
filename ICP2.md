@@ -30,7 +30,7 @@
 
 [[/Images/ICP2/Capture5.PNG|Capture]]
 
-### Output file:
+### Output:
 
 [[/Images/ICP2/Capture6.PNG|Capture]]
 
