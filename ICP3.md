@@ -1,4 +1,5 @@
 **1. Create a class Employee and then do the following**
+
 **•	Create a data member to count the number of Employees**
 **•	Create a constructor to initialize name, family, salary, department**
 **•	Create a function to average salary**
@@ -16,8 +17,8 @@
 
 
 **2. Web scraping**
-**Write a simple program that parse a Wiki page **
-**mentioned below and follow the instructions:**
+
+**Write a simple program that parse a Wiki page mentioned below and follow the instructions:**
 **https://en.wikipedia.org/wiki/Deep_learning**
 **•	Print out the title of the page**
 **•	Find all the links in the page (‘a’ tag)**
@@ -32,10 +33,17 @@
 
 [[/Images/ICP3/Capture10.PNG|Image1]]
 
+**Output file sample:**
+
+[[/Images/ICP3/Capture11.PNG|Image1]]
+[[/Images/ICP3/Capture1111.PNG|Image1]]
+
+
 **3. Numpy**
-*** Using NumPy create random vector of size 20 having only float in the range 1-20. **
-*** Then reshape the array to 4 by 5**
-*** Then replace the max in each row by 0 (axis=1)**
+
+**Using NumPy create random vector of size 20 having only float in the range 1-20.**
+**Then reshape the array to 4 by 5.**
+**Then replace the max in each row by 0 (axis=1).**
 
 **Source Code:**
 
