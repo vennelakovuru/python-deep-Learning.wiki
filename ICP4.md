@@ -1,3 +1,5 @@
+**Videolink - https://youtu.be/eEImoSxRphw**
+
 **Correlation between the ‘survived’ (target column) and ‘sex’ column for the Titanic usecase in class.**
  **Do you think we should keep this feature?**
 
