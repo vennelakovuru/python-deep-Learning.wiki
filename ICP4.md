@@ -23,14 +23,14 @@
 **Linear SVM method using scikit library**
 
 ***
-Similar to the Naive Bayes program above except that import SVC instead of GaussianNB packages in the program.
+* Similar to the Naive Bayes program above except that import SVC instead of GaussianNB packages in the program.
 
 [[/Images/ICP4/Capture3.PNG|Capture]]
 
 [[/Images/ICP4/Capture3op.PNG|Capture]]
 
 
-On comparing the accuracy score, the Naive Bayes classifier has a much higher score as compared to SVM.
-In conclusion here in this scenario NB classifier is a better algorithm for this data set.
+**On comparing the accuracy score, the Naive Bayes classifier has a much higher score as compared to SVM.**
+**In conclusion here in this scenario NB classifier is a better algorithm for this data set.**
 
 
