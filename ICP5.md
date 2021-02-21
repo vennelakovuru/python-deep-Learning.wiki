@@ -19,3 +19,12 @@ Below shown plots are before deleting outliers and after deleting outliers.
 2. Create Multiple Regression for the “Restaurant Revenue Prediction” dataset.
 
 ***
+
+We are reading the restaurant dataset using pandas library. Next we are reading the train and test data. Predictions are made using the predict method on the model. Evaluating the model by calculating the R^2 and RMSE values.
+
+
+[[/Images/ICP5/Capture4.PNG|Capture]]
+
+
+[[/Images/ICP5/Capture5.PNG|Capture]]
+
