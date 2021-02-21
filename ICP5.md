@@ -1,3 +1,4 @@
+**VideoLink: https://youtu.be/22kpjH3qOJU**
 
 1. Delete all the outlier data for the GarageArea field 
 
