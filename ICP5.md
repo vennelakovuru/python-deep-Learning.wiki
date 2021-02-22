@@ -38,7 +38,7 @@ We are reading the restaurant dataset using pandas library. Finding the top 5 co
 R2 Value : 0.04
 RMSE Value : 6339957718304.59
 
-[[/Images/ICP5/Capture4.PNG|Capture]]
+[[/Images/ICP5/Capture6.PNG|Capture]]
 
 
-[[/Images/ICP5/Capture4.PNG|Capture]]
+[[/Images/ICP5/Capture7.PNG|Capture]]
