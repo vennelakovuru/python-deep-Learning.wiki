@@ -1,0 +1,6 @@
+[[/Images/ICP6/code0.PNG|Capture]]
+[[/Images/ICP6/code1.PNG|Capture]]
+[[/Images/ICP6/code2.PNG|Capture]]
+[[/Images/ICP6/code3.PNG|Capture]]
+[[/Images/ICP6/code4.PNG|Capture]]
+[[/Images/ICP6/code5.PNG|Capture]]
