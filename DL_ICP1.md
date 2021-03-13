@@ -10,9 +10,9 @@ Here we Loaded the dataset using pandas. Splitting the data into train and test 
 
 **Output:**
 
-[[/Images/DL_ICP1/code1.PNG|Capture]]
+[[/Images/DL_ICP1/Output1BeforeAddingDenseLayers.PNG|Capture]]
 
-[[/Images/DL_ICP1/code1.PNG|Capture]]
+[[/Images/DL_ICP1/Output1AfterAddingDenseLayers.PNG|Capture]]
 
 
 **2. Change the data source to Breast Cancer dataset * available in the source code folder and make required changes. Report accuracy of the model.**
