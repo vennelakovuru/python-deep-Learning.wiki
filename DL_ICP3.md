@@ -35,6 +35,9 @@ Actual and predicted data:
 [[/Images/DL_ICP3/output9.PNG|Capture]]
 
 **Observation : Also added the embedding layer and observed Loss value and Accuracy value. We can observe from the below values that Loss is increased and accuracy is decreased**
+Evaluation result on Test Data : Loss = 1.0623382329940796, accuracy = 0.5020800232887268
+Evaluation result on Test Data with Embedded layer: Loss = 1.0574597120285034, accuracy = 0.4880799949169159
+Actual Value: 1 Predicted Value [1]
 
 
 **3.Apply the code on 20_newsgroup data set we worked in the previous classes**
