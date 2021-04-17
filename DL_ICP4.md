@@ -1,6 +1,7 @@
 **Video Link: https://www.youtube.com/watch?v=CesdP4tc4XI**
 
 **1. Follow the instruction below and then report how the performance changed.(apply all at once)**
+
 For this task, we followed the instructions and observed the changes in Accuracy and Loss for the given Source code and implemented model.
 
 [[/Images/DL_ICP4/code1.PNG|Capture]]
