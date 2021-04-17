@@ -8,13 +8,13 @@ For this task, we followed the instructions and observed the changes in Accuracy
 
 [[/Images/DL_ICP4/code2.PNG|Capture]]
 
-[[/Images/DL_ICP4/code2.PNG|Capture]]
+[[/Images/DL_ICP4/code3.PNG|Capture]]
 
-[[/Images/DL_ICP4/code2.PNG|Capture]]
+[[/Images/DL_ICP4/code4.PNG|Capture]]
 
-[[/Images/DL_ICP4/code2.PNG|Capture]]
+[[/Images/DL_ICP4/code5.PNG|Capture]]
 
-[[/Images/DL_ICP4/code2.PNG|Capture]]
+[[/Images/DL_ICP4/code6.PNG|Capture]]
 
 
 2. Predict the first 4 images of the test data using the above model. Then, compare with the actual label for those 4 images to check whether or not the model has predicted correctly.
