@@ -1,26 +1,32 @@
-In class programming:
-1. Follow the instruction below and then report how the performance changed.(apply all at once)
-•	Convolutional input layer, 32 feature maps with a size of 3×3 and a rectifier activation function.
-•	Dropout layer at 20%.
-•	Convolutional layer, 32 feature maps with a size of 3×3 and a rectifier activation function.
-•	Max Pool layer with size 2×2.
-•	Convolutional layer, 64 feature maps with a size of 3×3 and a rectifier activation function.
-•	Dropout layer at 20%.
-•	Convolutional layer, 64 feature maps with a size of 3×3 and a rectifier activation function.
-•	Max Pool layer with size 2×2.
-•	Convolutional layer, 128 feature maps with a size of 3×3 and a rectifier activation function.
-•	Dropout layer at 20%.
-•	Convolutional layer,128 feature maps with a size of 3×3 and a rectifier activation function.
-•	Max Pool layer with size 2×2.
-•	Flatten layer.
-•	Dropout layer at 20%.
-•	Fully connected layer with 1024 units and a rectifier activation function.
-•	Dropout layer at 20%.
-•	Fully connected layer with 512 units and a rectifier activation function.
-•	Dropout layer at 20%.
-•	Fully connected output layer with 10 units and a Softmax activation function
+Video Link: https://www.youtube.com/watch?v=CesdP4tc4XI
 
+1. Follow the instruction below and then report how the performance changed.(apply all at once)
 Did the performance change?
+For this task, we followed the instructions and observed the changes in Accuracy and Loss for the given Source code and implemented model.
+
+[[/Images/DL_ICP4/output1.PNG|Capture]]
+
+[[/Images/DL_ICP4/output1.PNG|Capture]]
 
 2. Predict the first 4 images of the test data using the above model. Then, compare with the actual label for those 4 images to check whether or not the model has predicted correctly.
+For this task, we saved the model as h5 and loaded to predict the first 4 images of the test data. Then, we have printed the actual label for those 4 images.
+
+[[/Images/DL_ICP4/output1.PNG|Capture]]
+
+
 3. Visualize Loss and Accuracy using the history object
+We have plotted the Loss and Accuracy curve using the history object.
+
+[[/Images/DL_ICP4/output1.PNG|Capture]]
+
+
+[[/Images/DL_ICP4/output1.PNG|Capture]]
+
+Bonus
+Program question 2 using the saved model (.h5 model)
+
+[[/Images/DL_ICP4/output1.PNG|Capture]]
+
+Conclusion:
+Learned Image classification with CNN. Training the model and evaluating the model
+
