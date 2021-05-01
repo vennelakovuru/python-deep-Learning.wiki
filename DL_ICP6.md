@@ -1,4 +1,4 @@
-Video:
+Video: https://youtu.be/X8Ed6StTPAk
 
 # Introduction:
 **In this ICP we learned types of types and applications of Autoencoder.**
